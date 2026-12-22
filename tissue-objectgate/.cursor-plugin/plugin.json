@@ -1,0 +1,12 @@
+{
+  "name": "tissue-objectgate",
+  "version": "1.0.0",
+  "description": "Share files from a connected S3 bucket and check recent downloads.",
+  "author": {
+    "name": "Tissue Systems",
+    "url": "https://tissue.systems"
+  },
+  "homepage": "https://tissue.systems/objectgate/",
+  "logo": "logo.png",
+  "mcpServers": "./mcp.json"
+}

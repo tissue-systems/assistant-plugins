@@ -1,0 +1,12 @@
+{
+  "name": "tissue-mast",
+  "version": "1.0.0",
+  "description": "Check probes and incidents, see who is on call and send test pages.",
+  "author": {
+    "name": "Tissue Systems",
+    "url": "https://tissue.systems"
+  },
+  "homepage": "https://tissue.systems/mast/",
+  "logo": "logo.png",
+  "mcpServers": "./mcp.json"
+}

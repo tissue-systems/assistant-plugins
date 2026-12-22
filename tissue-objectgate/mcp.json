@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "tissue-objectgate": {
+      "url": "https://tissue.systems/mcp/objectgate"
+    }
+  }
+}

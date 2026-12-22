@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "tissue-mast": {
+      "url": "https://tissue.systems/mcp/mast"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "tissue-systems",
+  "owner": {
+    "name": "Tissue Systems, Inc.",
+    "email": "support@tissue.systems"
+  },
+  "metadata": {
+    "description": "Tissue Mast and Tissue Objectgate as remote MCP servers"
+  },
+  "plugins": [
+    {
+      "name": "tissue-mast",
+      "source": "tissue-mast",
+      "description": "Check probes and incidents, see who is on call and send test pages."
+    },
+    {
+      "name": "tissue-objectgate",
+      "source": "tissue-objectgate",
+      "description": "Share files from a connected S3 bucket and check recent downloads."
+    }
+  ]
+}
